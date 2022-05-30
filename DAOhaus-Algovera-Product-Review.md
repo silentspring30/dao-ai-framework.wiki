@@ -20,9 +20,51 @@ Within a team [diversity and collaboration](https://www.ideou.com/blogs/inspirat
 
 
 # About Algovera DAO
+[Algovera](https://www.algovera.ai/) is a community of independent AI teams creating ethical AI applications. Our mission is to empower data scientists to work for themselves on their own ideas and keep ownership of their creations. 
+We describe Algovera in three layers: (i) community, (ii) tools/libraries/integrations, and (iii) commercialisation.
 
+Funding for independent AI teams: Algovera is a community of independent AI teams (called Squads). We are especially passionate about AI for Good including healthcare, science and climate. These teams are funded through the Algovera Micro-Grants [Program](https://docs.algovera.ai/blog/2021/12/23/Introducing%20Algovera%20AI%20x%20Web3%20Grants). Proposals are submitted on [Discourse](https://forum.algovera.ai/). We set up a DAO for each of these teams (currently using DAOhaus, previously Aragon). You can check out our full list of Squads and links to the respective DAOs [here](https://algovera.notion.site/Squads-194768658a044302a0cdc24d5d758b9d). All of our code is open source.  
 
-# Product feedback
+Infrastructure for decentralized AI: We want to make it as easy as possible for individuals to get from idea to deployed AI app. To achieve this, we are integrating many different technologies such as decentralized [storage](https://github.com/filecoin-project/devgrants/issues/517), compute, [marketplaces](https://port.oceanprotocol.com/t/algovera-a-decentralized-hub-for-data-scientists-in-web3-round-17/1828) and integrating environments such as [JupyterLab with MetaMask](https://www.youtube.com/watch?v=sjBYOxeHzG4).
+
+Decentralized AI community events: We run [study groups](https://docs.algovera.ai/blog/2022/05/09/Algovera%20Private%20AI%20Study%20Group), reading groups, [discussions](https://www.youtube.com/watch?v=iwf3muttuqQ&t=1699s), [hacking sessions](https://www.youtube.com/watch?v=AThhcQrjRQk&list=PLgIrgqrkZC93qCxZFx_kWzk2vFdvgJjJI), [hackathons](https://mirror.xyz/0x8b2622EEA6ca1cD84423a63DD551bAC913BAc932/Lk1S-PD3eEfxttwYFrD4yOZNmidZJzMY1kQpYEewv7Q) and IRL events.
+
+# DAO product user experience research findings 
+
+## Review sprint 1 [27/05/ - 30/05/2022]
+For a quick review, 1 qualitative interview and a qualitative typeform survey was conducted.
+Interview Operations Lead: Keaton
+Squad Typeform: Link
+
+### Question 1: How did you develop your requirements? Did you have functionality requirements document?
+A: Not really a document as such, only on a high-level, quick desktop research.
+Criteria:
+1. Fast and cheap voting: DAOs need to function on L2 Polygon. DAOhaus functions on 5 networks.
+2. Due to lack of blockchain security design pattern expertise: Robust safety, eg.g Gnosis safe minion and components based boosts features. 
+3. User friendly and excellent UI: Reduce friction during onboarding for data-scientists, who are not crypto-native.
+
+### Question 2: What's your intention for squads using DAOhaus?
+In order to get squads up to speed and autonomous quickly, Algovera's operations lead manually summons for each squad a DAO on DAOhaus. The main purpose for each squad is:
+- Manage funds 
+- Allocate % of shares for squad members
+- Manage future funding for squad
+- Manage voting and proposals
+
+### Question 3: Why are you using DAOhaus?
+The Algovera tested several DAO platforms such as Aragon, Hive (also based on Aragon) but encountered the following problems: 
+1. In Jan 2022, Polygon Aragon platform issues: Polygon - transactions failed, - incorrect gas fees 
+2. Due to the urgency to get to get our squads funded, we then chose DAOhaus because it performed the best on polygon.
+3. Also liked safety gnosis safe minions.
+4. We are really happy with DAOhaus so far, it's really reliable. 
+
+### Question 4: How are your squads using DAOhaus? Squads are small only 3-4 people.
+Interestingly, DAOhaus platform is mainly used for:
+1. Management of funds, main use case is: transfers to wallet to convert to FIAT and send to bank accounts.
+2. Little proposal functionality is used, 2 proposals per month.
+3. Management of future funding such as Ocean.
+
+### Question 5: 
+
 
 
 
