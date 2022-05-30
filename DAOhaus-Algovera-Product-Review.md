@@ -3,7 +3,7 @@
 This is a user experience design review of DAOhaus for Algovera. It forms the basis of continuous research for a decentralized AI DAO framework. This research follows the [Design Thinking Framework](https://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf).
 
 # Approach
-Design Thinking is a framework for complex problem solving and has been widely applied by various disciplines Digital Product, Healthcare, Product and BioEngineering. As a methodology it has been popularized by [Tim Brown](https://designthinking.ideo.com/), founder of IDEO since 1978.
+Design Thinking is a framework for complex problem solving and has been widely applied by various disciplines e.g. Digital Product, Healthcare, Social innovation and BioEngineering. As a methodology it has been popularized by [Tim Brown](https://designthinking.ideo.com/), founder of IDEO since 1978.
  
 Design thinking is a non-linear, iterative process that cross-disciplinary teams use to firstly understand users and their context, and address ill-defined or unknown problems. It is  particularly useful in developing products and services with a high factor of uncertainty and within a dynamic and rapidly evolving environment such as web3. 
 
@@ -66,7 +66,8 @@ Interestingly, DAOhaus platform is mainly used for:
 ### Question 5: 
 
 
-
+## Review sprint 2 [30/05/ - 03/06/2022]
+Evaluate findings from typeform
 
 
 # Resources
